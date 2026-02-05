@@ -12,7 +12,7 @@ This document captures the initial, unprocessed requirements for the project. Re
 
 ## Initial Requirements
 
-<!-- Add your requirements here -->
+je veux creer un projet: une web app de poker en ligne, ou je peux rejoindre une table et jouer a une partie. 
 
 ---
 
