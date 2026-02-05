@@ -15,14 +15,12 @@ sys.path.insert(0, str(project_root))
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.database.connection import init_database
-
-# Import routes (create these as needed)
-# from backend.api.routes import example
+from backend.api.routes.auth import router as auth_router
 
 # Create FastAPI app
 app = FastAPI(
-    title="API Template",
-    description="Template FastAPI application",
+    title="Poker API",
+    description="Online Poker Web Application API",
     version="1.0.0"
 )
 
@@ -35,8 +33,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Include routers (uncomment when routes are created)
-# app.include_router(example.router, prefix="/api", tags=["example"])
+# Include routers
+app.include_router(auth_router)
 
 
 @app.on_event("startup")
